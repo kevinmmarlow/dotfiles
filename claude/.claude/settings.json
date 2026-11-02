@@ -96,7 +96,6 @@
       "NotebookEdit"
     ]
   },
-  "model": "opus[1m]",
   "disableBundledSkills": true,
   "hooks": {
     "PreToolUse": [
@@ -133,7 +132,8 @@
     "ruby-lsp@claude-plugins-official": true,
     "slack@claude-plugins-official": true,
     "superpowers@claude-plugins-official": true,
-    "swift-lsp@claude-plugins-official": true
+    "swift-lsp@claude-plugins-official": true,
+    "discord@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "gitkraken": {
@@ -156,6 +156,7 @@
     }
   },
   "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
   "theme": "dark",
   "autoMode": {
     "environment": [

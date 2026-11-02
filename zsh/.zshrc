@@ -121,12 +121,6 @@ export PATH=$PATH:$ANDROID_HOME/emulator
 export PATH="/Users/kevinmarlow/.codeium/windsurf/bin:$PATH"
 
 ulimit -n 8192
-# bun completions
-[ -s "/Users/kevinmarlow/.bun/_bun" ] && source "/Users/kevinmarlow/.bun/_bun"
-
-# bun
-export BUN_INSTALL="$HOME/.bun"
-export PATH="$BUN_INSTALL/bin:$PATH"
 
 # Orbstack
 source ~/.orbstack/shell/init.zsh 2>/dev/null || :
@@ -147,3 +141,4 @@ export PATH=$(go env GOBIN):$PATH
 eval "$(zoxide init zsh)"
 
 eval "$(starship init zsh)"
+export GOPRIVATE=github.com/angellist/*
