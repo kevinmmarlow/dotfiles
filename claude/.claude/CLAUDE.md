@@ -61,22 +61,7 @@ Create directories with `mkdir -p` as needed.
 
 # PRs & Code Review
 
-PR descriptions: Summary (required) → How it works / How it was breaking (optional) → Prerequisites / Required for (if applicable) → Test plan (checkbox format, required).
-
-<example>
-## Summary
-- concise change description(s) go here
-
-## How it works
-- User story goes here
-
-## Prerequisites
-- Link to related PRs or necessary external changes
-
-## Test plan
-- [X] New spec test "xyz" passes
-- [ ] Run through "abc" user story via ...
-</example>
+Write PR descriptions with the `pr-body` skill. Do not use the upstream `pr` skill.
 
 PR comments with TODOs use checkbox format: `- [ ] description here`.
 
