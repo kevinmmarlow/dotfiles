@@ -65,6 +65,8 @@ Write PR descriptions with the `pr-body` skill. Do not use the upstream `pr` ski
 
 PR comments with TODOs use checkbox format: `- [ ] description here`.
 
+Review teammates' PRs with the `review-pr` skill.
+
 # Plans
 
 End every plan with a list of unresolved questions (if any).
